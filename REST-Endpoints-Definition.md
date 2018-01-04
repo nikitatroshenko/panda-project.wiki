@@ -28,7 +28,9 @@ deletes user identified by `{id}`
 
 `GET /projects/{id}`
 
-`POST /projects`
+`POST /{username}/projects`
+
+Create a new **Project** managed by user with username=`{username}`.
 
 `PUT /projects/{id}`
 
@@ -40,7 +42,9 @@ deletes user identified by `{id}`
 
 `GET /tickets/{id}`
 
-`POST /tickets`
+`POST /{projectKey}/tickets`
+
+Creates a new ticket under project identified by `{projectKey}`
 
 `PUT /tickets/{id}`
 
