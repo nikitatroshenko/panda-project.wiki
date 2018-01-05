@@ -90,7 +90,7 @@ The ticket JSON has the following format:
 }
 ```
 
-`POST /{projectKey}/tickets`
+`POST /{username}/{projectKey}/tickets`
 
 Creates a new ticket under project identified by `{projectKey}`. It is not supported for now to create a ticket with specified `assignee` field. Use `PUT` method to update this field. The field `project` is ignored while creation since project is defined by path variable.
 
